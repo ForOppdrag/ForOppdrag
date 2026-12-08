@@ -1,93 +1,56 @@
-<p align="center">
-  <a href="https://oppdrag.tech/"><img src="https://raw.githubusercontent.com/ForOppdrag/oppdrag-brand-assets/main/svg/01-icone-transparente.svg" width="100" alt="Logo Oppdrag.tech"></a>
-</p>
+<p align="center"><a href="https://oppdrag.tech/"><img src="assets/banner.svg" alt="Oppdrag.tech — Build with rigor. Deploy with trust." width="100%"></a></p>
 
-<h1 align="center">Oppdrag.tech</h1>
-<p align="center"><strong>Génie logiciel · Intelligence artificielle · Data science</strong></p>
-<p align="center">De vos enjeux métiers à des systèmes opérationnels.</p>
-<p align="center">Dijon, France · Recherche appliquée · Ingénierie responsable</p>
+<p align="center"><strong>Applied AI · Data science · Software engineering</strong></p>
+<p align="center"><a href="https://oppdrag.tech/">Website</a> · <a href="https://github.com/ForOppdrag/oppdrag-research">Research Lab</a> · <a href="https://oppdrag.tech/notes">Technical notes</a> · <a href="mailto:contact@oppdrag.tech">Contact</a></p>
 
-Bureau d’études et éditeur de solutions technologiques basé à Dijon, France. Nous concevons, développons et industrialisons des logiciels et des systèmes d’intelligence artificielle adaptés aux contraintes métier, de sécurité et de souveraineté.
+Oppdrag.tech is a technology engineering firm and software publisher based in Dijon, France. We design AI and software systems with a focus on evidence, security, reproducibility and operational requirements.
 
-[Site officiel](https://oppdrag.tech/) · [Mnemo](https://oppdrag.tech/knowledge-ai) · [Recherche & développement](https://oppdrag.tech/recherche-developpement) · [Notes techniques](https://oppdrag.tech/notes)
+## Open Source Engineering Tools
 
-## Nos expertises
+Free, science-informed tools for AI engineers and organizations. Run the applications in your browser or explore the source code and methodology in each repository.
 
-| Intelligence artificielle | Data science & ingénierie des données | Génie logiciel |
-| --- | --- | --- |
-| IA générative, RAG, recherche hybride | Statistiques, machine learning, modèles prédictifs | Architecture, API, applications métier |
-| NLP, agents IA, évaluation des LLM | Pipelines, qualité et interopérabilité des données | Tests, CI/CD, intégration et déploiement |
-| Inférence locale et abstention | Analyse d'anomalies, aide à la décision | Sécurité, observabilité et maintenabilité |
+<table><tr><td width="50%" align="center"><a href="https://github.com/ForOppdrag/oppdrag-llm-calculator"><img src="assets/llm.svg" alt="LLM Calculator — GPU memory estimation" width="100%"></a><br><a href="https://github.com/ForOppdrag/oppdrag-llm-calculator">Source code &amp; documentation</a> · <a href="https://foroppdrag.github.io/oppdrag-llm-calculator/">Launch tool</a></td><td width="50%" align="center"><a href="https://github.com/ForOppdrag/oppdrag-rag-sizer"><img src="assets/rag.svg" alt="RAG Sizer — RAG infrastructure sizing" width="100%"></a><br><a href="https://github.com/ForOppdrag/oppdrag-rag-sizer">Source code &amp; documentation</a> · <a href="https://foroppdrag.github.io/oppdrag-rag-sizer/">Launch tool</a></td></tr><tr><td width="50%" align="center"><a href="https://github.com/ForOppdrag/oppdrag-ai-cost"><img src="assets/cost.svg" alt="AI Cost Calculator — Project budget and TCO" width="100%"></a><br><a href="https://github.com/ForOppdrag/oppdrag-ai-cost">Source code &amp; documentation</a> · <a href="https://foroppdrag.github.io/oppdrag-ai-cost/">Launch tool</a></td><td width="50%" align="center"><a href="https://github.com/ForOppdrag/oppdrag-ai-maturity"><img src="assets/maturity.svg" alt="AI Maturity — Organizational assessment" width="100%"></a><br><a href="https://github.com/ForOppdrag/oppdrag-ai-maturity">Source code &amp; documentation</a> · <a href="https://foroppdrag.github.io/oppdrag-ai-maturity/">Launch tool</a></td></tr></table>
 
-## Produits et prototypes
+The calculators provide indicative estimates and assessments; their analytical models and scoring methods are not yet empirically validated across real-world deployments. See each project's documentation for assumptions and limitations.
 
-| Solution | Domaine | Maturité |
-| --- | --- | --- |
-| [Mnemo (Mnεmo)](https://oppdrag.tech/knowledge-ai) | Assistant documentaire souverain, RAG local | Fonctionnel et démontrable |
-| Scalpel | Extraction et structuration de données documentaires | Prototype |
-| Sismo | Détection d'anomalies dans les données | Prototype |
+## Applied Research Lab
 
-### Mnemo — IA documentaire souveraine
+**[Oppdrag Applied Research Lab](https://github.com/ForOppdrag/oppdrag-research)** — research governance, hypotheses, reproducible experimental protocols and documented limitations.
 
-Notre assistant documentaire combine recherche lexicale et vectorielle, génération de réponses sourcées et abstention lorsque les preuves sont insuffisantes.
+Research areas: evidence attribution and abstention, offline language models, business ontologies, anomaly detection and reproducible evaluation.
 
-- Exécution locale des composants d’IA, sans API d’IA externe en fonctionnement.
-- Références documentaires vérifiables et journal d’audit.
-- Évaluation sur des jeux de questions reproductibles.
-- Fonctionnement hors connexion après installation ; installation et mises à jour nécessitant un accès sortant temporaire dans l’offre standard.
+[Research & development](https://oppdrag.tech/recherche-developpement) · [Technical notes](https://oppdrag.tech/notes)
 
-Mnemo est un produit propriétaire, distinct des démonstrateurs publics de ce profil. L’offre standard n’est pas destinée aux informations classifiées ou portant la mention Diffusion Restreinte. Les besoins soumis à ces contraintes font l’objet d’un examen spécifique.
+## Agent engineering & public prototypes
 
-**[Découvrir Mnemo et demander une démonstration](https://oppdrag.tech/knowledge-ai)**
-
-## Recherche appliquée
-
-**[Oppdrag.tech Applied Research Lab](https://github.com/ForOppdrag/oppdrag-research)** — portail du programme de recherche appliquée, de la gouvernance scientifique et des protocoles expérimentaux reproductibles.
-
-Nos axes de recherche : abstention et attribution des réponses, modèles de langage hors réseau, ontologies métier, détection d’anomalies, évaluation reproductible et industrialisation des modèles.
-
-Notre démarche : formuler une hypothèse, définir les critères d’évaluation, expérimenter, documenter les résultats et leurs limites.
-
-[Nos axes de R&D](https://oppdrag.tech/recherche-developpement) · [Nos notes techniques](https://oppdrag.tech/notes)
-
-### Notes techniques publiées
-
-- 2 décembre 2026 — Pourquoi notre assistant documentaire refuse de répondre.
-- 2 décembre 2026 — Faire tourner un grand modèle de langage sans réseau.
-
-[Lire les notes techniques](https://oppdrag.tech/notes)
-
-## Démonstrateurs publics
-
-| Dépôt | Contenu |
+| Repository | Purpose |
 | --- | --- |
-| [oppdrag-public-pocs](https://github.com/ForOppdrag/oppdrag-public-pocs) | Maquettes Python reproductibles : recherche lexicale, agrégation d’événements et audit de configuration fictive. |
-| [missionos-agent-kit](https://github.com/ForOppdrag/missionos-agent-kit) | Exemple d’agent d’analyse des preuves de compétence. |
-| [agent-cadrage-projet-sinvestir](https://github.com/ForOppdrag/agent-cadrage-projet-sinvestir) | Prototype de qualification et de structuration d’un besoin métier. |
+| [MissionOS Agent Kit](https://github.com/ForOppdrag/missionos-agent-kit) | Example agent for competency evidence analysis |
+| [Public POCs](https://github.com/ForOppdrag/oppdrag-public-pocs) | Reproducible Python prototypes for retrieval, event aggregation and configuration auditing |
+| [Project scoping agent](https://github.com/ForOppdrag/agent-cadrage-projet-sinvestir) | Prototype for business requirements qualification |
 
-Les démonstrateurs illustrent des méthodes d’ingénierie ; ils ne constituent ni des références clients ni des garanties de performances en production. Les droits d’utilisation sont définis par les licences propres à chaque dépôt.
+Public prototypes demonstrate engineering approaches; they are not customer references or production performance guarantees. Each repository defines its own usage rights.
 
-## Identité visuelle
+## Products
 
-Les ressources graphiques officielles sont disponibles dans [oppdrag-brand-assets](https://github.com/ForOppdrag/oppdrag-brand-assets), sous les conditions d’utilisation du dépôt.
+| Product | Focus | Status |
+| --- | --- | --- |
+| [Mnemo](https://oppdrag.tech/knowledge-ai) | On-premises document assistant with hybrid retrieval, verifiable citations and abstention | Functional demonstrator |
+| Scalpel | Document extraction and structuring | Prototype |
+| Sismo | Data anomaly detection | Prototype |
 
-## Ingénierie responsable
+Mnemo is proprietary and distinct from the public tools above. Its standard offering runs AI components locally without external AI APIs during operation; installation and updates require temporary outbound access. The standard offering is not intended for classified or Diffusion Restreinte information. Such needs require a separate assessment.
 
-- Traçabilité des décisions techniques et des résultats.
-- Sécurité et protection des données dès la conception.
-- Supervision humaine et évaluation proportionnée aux risques.
-- Documentation des limites, réversibilité et maîtrise des ressources.
+## Engineering principles
+
+Evidence and traceability · Security and privacy by design · Human oversight · Reproducible evaluation · Documented limitations · Reversibility.
+
+## Français
+
+Oppdrag.tech est un bureau d’études et éditeur de solutions technologiques basé à Dijon. Nous concevons et industrialisons des logiciels et des systèmes IA adaptés aux contraintes métier, de sécurité et de souveraineté. Nos outils gratuits permettent de dimensionner les infrastructures LLM et RAG, d’estimer les budgets et d’évaluer la maturité IA. Notre laboratoire documente ses hypothèses, ses protocoles et ses limites.
+
+[Site officiel](https://oppdrag.tech/) · [Découvrir Mnemo](https://oppdrag.tech/knowledge-ai) · [Recherche](https://oppdrag.tech/recherche-developpement) · [Contact](mailto:contact@oppdrag.tech)
 
 ---
 
-## English
-
-**Applied AI · Data science · Software engineering**
-
-Oppdrag.tech is a technology engineering firm and software publisher based in Dijon, France. We design and build AI and software systems with a focus on evidence, security, reproducibility and operational requirements.
-
-Our flagship product, **Mnemo**, is an on-premises document assistant combining hybrid retrieval, verifiable citations and abstention when evidence is insufficient. We also develop **Scalpel** (document data extraction) and **Sismo** (anomaly detection), both currently prototypes. Our public repositories showcase small engineering prototypes, not production benchmarks or customer deployments.
-
-We welcome research collaborations and technical partnerships.
-
-**Website:** [oppdrag.tech](https://oppdrag.tech/) · **Contact:** [contact@oppdrag.tech](mailto:contact@oppdrag.tech)
+<p align="center"><a href="https://github.com/ForOppdrag/oppdrag-brand-assets">Brand assets</a> · <a href="docs/profile-previous.md">Previous institutional presentation</a><br><sub>ENGINEERED IN FRANCE · OPPDRAG.TECH</sub></p>

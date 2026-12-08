@@ -42,6 +42,8 @@ Mnemo est un produit propriétaire, distinct des démonstrateurs publics de ce p
 
 ## Recherche appliquée
 
+**[Oppdrag.tech Applied Research Lab](https://github.com/ForOppdrag/oppdrag-research)** — portail du programme de recherche appliquée, de la gouvernance scientifique et des protocoles expérimentaux reproductibles.
+
 Nos axes de recherche : abstention et attribution des réponses, modèles de langage hors réseau, ontologies métier, détection d’anomalies, évaluation reproductible et industrialisation des modèles.
 
 Notre démarche : formuler une hypothèse, définir les critères d’évaluation, expérimenter, documenter les résultats et leurs limites.

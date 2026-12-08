@@ -1,4 +1,4 @@
-<p align="center"><a href="https://oppdrag.tech/"><img src="assets/cover-research-v2.svg" alt="Oppdrag.tech — Build with rigor. Deploy with trust." width="100%"></a></p>
+<p align="center"><a href="https://oppdrag.tech/"><img src="assets/cover-research-v3.svg" alt="Oppdrag.tech — Build with rigor. Deploy with trust." width="100%"></a></p>
 
 <p align="center"><strong>Applied AI · Data science · Software engineering</strong></p>
 <p align="center"><a href="https://oppdrag.tech/">Website</a> · <a href="https://github.com/ForOppdrag/oppdrag-research">Research Lab</a> · <a href="https://oppdrag.tech/notes">Technical notes</a> · <a href="mailto:contact@oppdrag.tech">Contact</a></p>
